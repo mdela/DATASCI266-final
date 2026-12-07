@@ -1,4 +1,4 @@
-# Install PyTorch first for your platform (see README.md), then:
+pytorch
 transformers
 accelerate
 datasets
