@@ -1,0 +1,13 @@
+# Install PyTorch first for your platform (see README.md), then:
+transformers
+accelerate
+datasets
+scikit-learn
+scipy
+pandas
+numpy
+matplotlib
+jupyter
+ipywidgets
+requests
+openpyxl
